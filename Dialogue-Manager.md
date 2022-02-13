@@ -1,6 +1,4 @@
- Dialogue Manager
---------------------------------------------------
-
+ 
  To show a level up dialog pass through:
 
  1. The current activity you are in, 
